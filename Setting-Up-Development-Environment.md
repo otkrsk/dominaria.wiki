@@ -27,7 +27,7 @@ project-root/
 
 At the bottom of the `.env` file, add the following line:
 ```
-API_KEY=thisisalongassapikeybigrespecttoyouifyoutriedreadingthewholeline
+API_KEY=tH!s1$@l0ng@s$@p1kEY1RE$peC+y0uf0rTrY!NG2Re@dTH1$wh0LeL!Ne
 ```
 
 Save and close the file. You are now ready to start developing!
