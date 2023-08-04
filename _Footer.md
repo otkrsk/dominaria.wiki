@@ -1,1 +1,0 @@
-Manufactured and conceived in Berlin, Germany.
