@@ -1,0 +1,1 @@
+To start development, you must first purchase an M2 MacBook Pro.
